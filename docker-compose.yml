@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    container_name: cityfix_container
+    network_mode: "bridge" # Asegura un puente limpio con el adaptador de red de tu PC
+    volumes:
+      - .:/app
+      - /app/node_modules
+    dns:
+      - 8.8.8.8 # DNS Principal Google
+      - 1.1.1.1 # DNS Secundario Cloudflare (Respaldo)
+    environment:
+      - NODE_ENV=test
+    command: node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand

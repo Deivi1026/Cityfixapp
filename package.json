@@ -1,0 +1,17 @@
+{
+  "name": "cityfix-app",
+  "version": "1.0.0",
+  "description": "CityFix Infrastructure Testing Environment",
+  "main": "src/utils/reportEngine.js",
+  "type": "module",
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
